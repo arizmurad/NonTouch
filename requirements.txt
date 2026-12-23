@@ -1,0 +1,5 @@
+numpy>=1.26,<2
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+pynput==1.8.1
+onnxruntime==1.23.2
